@@ -17,7 +17,7 @@ MMD自動トレースでは、まずOpenPoseによる二次元姿勢推定を行
 
 下の図はOpenPoseとtf-pose-estimation(MobileNet v2)の推定結果の比較です。若干の差異はあるのですが、どちらも同じような結果が得られています。
 
-![compare_openpose_tfpose-2.png](https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/47287/eae56459-8e91-a9a5-5a2a-a846f8dd1682.png)
+![compare_openpose_tfpose-2.png](img/compare_openpose_tfpose-2.png)
 
 
 ただし、OpenPoseと同じ機能が全てtf-pose-estimationに実装されているわけではありません。tf-pose-estimationをOpenPoseの代わりに使うには、MMD自動トレースで使われているOpenPoseの機能を tf-pose-estimation に追加する必要がありました。
@@ -122,7 +122,7 @@ run_video.py はデフォルトでポーズ推定結果を画面表示するの�
 - 動画に写っている人の数: 1人
 
 結果は下記のとおり。単位は[hour]
-![実行時間比較グラフ.png](https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/47287/3e8ba47f-3ede-2db3-4540-7f4e8a444d43.png)
+![実行時間比較グラフ.png](img/compare_time.png)
 
 |                 | 旧バージョン | 新バージョン        |
 |:----------------|------------:|-------------------:|
